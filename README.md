@@ -28,7 +28,7 @@ Supports multiple pages scraping
 
 Clean and readable code structure
 
-🚀 How to Run the Project Clone this repository
+How to Run the Project Clone this repository
 
 Install required libraries:
 
